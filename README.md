@@ -60,4 +60,4 @@ python Evaluation.py --input_file answers.json --model gpt-4o
 ```
 
 ## 📄 License
-MIT License.
+Apache-2.0 license.
